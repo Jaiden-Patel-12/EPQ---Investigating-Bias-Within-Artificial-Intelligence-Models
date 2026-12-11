@@ -5,7 +5,9 @@ This independent research project was completed as part of my Extended Project Q
 The project investigates how bias can be introduced into artificial intelligence and machine learning models, exploring its impact on accuracy, reliability and fairness through secondary research and practical experimentation.
 
 ## Why I Chose My Topic
-I chose the topic of Artificial intelligence as I wanted to understand the technology which was becoming more frequently used. The curiosity I faced then made me just after the inception of the project to make my project more specialised into biases as I understood AI is a vast topic which I would not be able to cover within my project deadline effectively. Focusing on a particular topic within AI helped me to fully understand the research I was looking into and ensured I did not rush to the extent which not focusing on a particular topic would have entailed. 
+I initially chose to investigate artificial intelligence due to my growing interest in the technology and its increasing use across different industries.
+During the early stages of my project, I recognised that artificial intelligence was too broad a subject to investigate effectively within the available timeframe. I therefore decided to narrow my research to focus specifically on bias within artificial intelligence models.
+This allowed me to explore the subject in greater depth, investigate the factors influencing model predictions and develop a greater understanding of the importance of accuracy, reliability and fairness within AI systems.
 
 ## Research Question
 
