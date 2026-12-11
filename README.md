@@ -16,10 +16,13 @@ This allowed me to explore the subject in greater depth, investigate the factors
 This question allowed me to investigate how training data, algorithms and human decisions can introduce bias into AI models, while considering the wider impact on society.
 
 ## My Approach 
-- Researched How Artificial Intelligence Models are trained.
-- Investigates the types of biases which can be introduced to ML models.
-- Organised my research to conduct two practical experiments which involved me creating two small-scale datasets which showed how bias can affect model predictions. 
-- Produced a magazine article to overview the project and all my findings.
+- Researched how artificial intelligence and machine learning models are trained.
+- Investigated different types of bias and how they can be introduced into machine learning models.
+- Evaluated information from multiple sources and compared research findings.
+- Designed and conducted two practical experiments using independently created datasets.
+- Analysed model predictions and confidence scores to investigate the effects of bias.
+- Produced a magazine article presenting my research, experiments and findings.
+- Delivered a presentation outlining my project, findings and personal development.
 
 ## Key Findings 
 - The quality and representation of training data can significantly influence model performance.
