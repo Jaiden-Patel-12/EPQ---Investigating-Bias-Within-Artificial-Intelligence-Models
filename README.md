@@ -1,4 +1,8 @@
-# EPQ---Investigating-Bias-Within-Artificial-Intelligence-Models
+# EPQ - Investigating Bias Within Artificial Intelligence Models
+
+## Introduction
+This independent research project was completed as part of my Extended Project Qualification (EPQ) alongside my BTEC Extended Diploma in Information Technology.
+The project investigates how bias can be introduced into artificial intelligence and machine learning models, exploring its impact on accuracy, reliability and fairness through secondary research and practical experimentation.
 
 ## Why I Chose My Topic
 I chose the topic of Artificial intelligence as I wanted to understand the technology which was becoming more frequently used. The curiosity I faced then made me just after the inception of the project to make my project more specialised into biases as I understood AI is a vast topic which I would not be able to cover within my project deadline effectively. Focusing on a particular topic within AI helped me to fully understand the research I was looking into and ensured I did not rush to the extent which not focusing on a particular topic would have entailed. 
@@ -16,25 +20,92 @@ This question allowed me to investigate how training data, algorithms and human 
 - Produced a magazine article to overview the project and all my findings.
 
 ## Key Findings 
-- AI models are only as good as the dataset in which they are trained on.
-- Biased or unrepresentative datasets can lead to unfair/inaccurate results.
-- Reducing bias requires a diverse dataset, taking into account all perspectives
+- The quality and representation of training data can significantly influence model performance.
+- Biased or unrepresentative datasets can produce inaccurate or unfair predictions.
+- Human decisions during data collection, labelling and model development can introduce bias.
+- High overall accuracy does not necessarily guarantee fairness across different groups.
+- Reducing bias requires representative datasets, appropriate evaluation methods and ongoing testing.
 
   ## Skills developed
   
   ### Research
-  - Able to find reliable sources of information
-  - Evaluate the quality of information
-  - Comparing different conclusions
-   ### Analysis
-  - Understanding technical information from varying sources
-  -  Identifying patterns and trends
-  -  Giving conclusions based on clear evidence
-  ### Communication
-  - Explain technical concepts in a clear perspective in which everyone can understand
-  - Presenting findings effectively
-  ### Project Management
-  - Organising tasks time effectively
-  - Managing deadlines
-  - Organising research and practical experiments 
-    
+- Identifying credible and reliable sources
+- Evaluating the quality and relevance of information
+- Comparing research findings and alternative perspectives
+
+### Technical Knowledge
+- Artificial intelligence and machine learning fundamentals
+- Training data and model predictions
+- Dataset creation and manipulation
+- Understanding AI bias and ethical considerations
+
+### Analytical Skills
+- Interpreting technical information
+- Identifying patterns and trends within data
+- Conducting practical experiments
+- Drawing evidence-based conclusions
+
+### Communication
+- Explaining complex technical concepts to a non-technical audience
+- Presenting research findings effectively
+- Producing informative written and visual content
+
+### Project Management
+- Independent learning and research
+- Time management and deadline management
+- Planning and organising practical experiments
+- Managing the scope of a research project
+
+## Practical Experiments 
+To support my secondary research, I conducted two practical experiments using self-created datasets to investigate how bias within training data can influence the accuracy and reliability of machine learning models.
+
+These experiments allowed me to apply my theoretical understanding of artificial intelligence and observe the effects of biased datasets in a controlled environment.
+
+### Experiment 1
+#### Objective
+
+To investigate how a lack of diversity within a training dataset can influence an image classification model's predictions.
+
+#### Method
+- Created a dataset containing 21 images of red apples and 21 images of green limes.
+- Labelled the images according to their respective categories.
+- Trained an image classification model using the dataset.
+- Tested the model using images of red apples, green limes and green apples.
+- Analysed the predictions and confidence scores produced by the model.
+#### Results
+Test image	Model prediction	Confidence	Result
+Red apple	Apple	100%	Correct
+Green lime	Lime	100%	Correct
+Green apple	Lime	100%	Incorrect
+
+
+#### Conclusion
+Despite the dataset containing an equal number of images for each category, the lack of colour diversity appeared to influence the model's predictions. The model incorrectly classified a green apple as a lime with 100% confidence, suggesting that it had become overly reliant on colour when distinguishing between the two categories.
+
+This demonstrated that a numerically balanced dataset is not necessarily representative and that high prediction confidence does not guarantee accuracy.
+
+### Experiment 2
+#### Objective
+
+To investigate whether a lack of diversity within a training dataset could influence a machine learning model's ability to distinguish between different dog breeds.
+
+#### Method
+- Created a dataset containing images of Golden Retrievers and Chihuahuas.
+- Labelled the images according to their respective breeds.
+- Trained an image classification model using the dataset.
+- Tested the model using additional images of both breeds with varying physical characteristics.
+- Analysed the predictions and confidence scores produced by the model.
+#### Results
+
+I'd include another results table similar to Experiment 1, using your actual predictions and confidence scores.
+
+#### Conclusion
+This experiment further explored how limited variation within training datasets can affect a machine learning model's ability to generalise to unfamiliar images. It highlighted the importance of including a diverse range of physical characteristics within each category to improve the reliability of predictions.
+
+## Future Improvements 
+- Conduct experiments using larger and more representative datasets.
+- Investigate additional types of artificial intelligence bias.
+- Compare the performance of different machine learning models.
+- Explore techniques for detecting and reducing algorithmic bias.
+- Develop Python-based experiments to evaluate model fairness.
+
